@@ -1,0 +1,13 @@
+{
+  // Family Compass / 家庭引路 - static mockup. Every file in this directory is
+  // published as-is: no build step, no server code, no bindings.
+  "name": "family-compass",
+  "compatibility_date": "2026-12-14",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./",
+    // "none" = serve paths exactly. The default rewrites /pathway.html to
+    // /pathway with a 307 hop, which every internal link would pay for.
+    "html_handling": "none"
+  }
+}

@@ -1,0 +1,5 @@
+# Not uploaded to Cloudflare - internal only
+screenshots
+.*
+README.md
+wrangler.jsonc

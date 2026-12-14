@@ -1,0 +1,6 @@
+# Reference renders (stale, pre-rebrand) and tooling
+screenshots/
+.cloudflare/
+.wrangler/
+node_modules/
+.DS_Store
